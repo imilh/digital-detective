@@ -1,6 +1,6 @@
 from datetime import datetime
 
-class Witness_statement:
+class WitnessStatement:
     def __init__(self, statement_id, witness_id, content, date_given, location, statement_type, source, reliability="Unknown"):
         if statement_id == None or statement_id == "":
             raise ValueError("Missing statement_id")
