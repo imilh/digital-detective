@@ -1,0 +1,483 @@
+{
+    "case_id": "CASE001",
+    "title": "The Missing Research Drive",
+    "description": "On December 18, 2026, a confidential research drive disappeared from the Helix Research Institute in Lyon. The drive contained months of unpublished research belonging to the institute's Quantum Materials Division. It was last confirmed to be inside Dr. Elias Laurent's office at 18:20. By 20:00, it was gone. Only a small number of people could have accessed the office that evening. The investigation requires reconstructing the timeline, examining conflicting accounts, and determining who had both the opportunity and the motive to take the drive.",
+    "max_supporting_items": 10,
+    "solution": "SUSPECT003",
+
+    "suspects": [{
+            "suspect_id": "SUSPECT001",
+            "name": "Daniel Moreau",
+            "age": 27,
+            "occupation": "Research Assistant",
+            "description": "A junior researcher working directly under Dr. Laurent. Daniel is ambitious and has recently been frustrated by the lack of recognition for his work.",
+            "relationship_to_case": [
+                "Research assistant to Dr. Laurent",
+                "Had regular access to the research laboratory",
+                "Worked with the missing research data"
+            ],
+            "statement": "I finished my work around 18:30. I packed my things and left the institute shortly afterward. I did not go back to Dr. Laurent's office after leaving.",
+            "alibi": "Claims he left the institute at approximately 18:35 and went directly home.",
+            "height": "178 cm",
+            "hair_color": "Brown",
+            "eye_color": "Hazel",
+            "build": "Slim",
+            "distinguishing_features": "Usually wears a silver watch on his left wrist."
+        },
+        {
+            "suspect_id": "SUSPECT002",
+            "name": "Sarah Klein",
+            "age": 31,
+            "occupation": "PhD Researcher",
+            "description": "A highly regarded researcher who has been working on a competing project within the same division.",
+            "relationship_to_case": [
+                "Researcher in the same division",
+                "Had access to the laboratory",
+                "Competed with Dr. Laurent for an upcoming research grant"
+            ],
+            "statement": "I stayed in the laboratory until around 19:00. I never entered Dr. Laurent's office that evening. After finishing my work, I went downstairs to the cafeteria and then left.",
+            "alibi": "Claims she remained in the laboratory until 19:00 and then spent approximately twenty minutes in the cafeteria.",
+            "height": "165 cm",
+            "hair_color": "Blonde",
+            "eye_color": "Blue",
+            "build": "Average",
+            "distinguishing_features": "Small scar above her right eyebrow."
+        },
+        {
+            "suspect_id": "SUSPECT003",
+            "name": "Marc Delacroix",
+            "age": 39,
+            "occupation": "Laboratory Technician",
+            "description": "The senior technician responsible for maintaining the division's equipment and security systems. He has worked at the institute for nine years and knows the building extremely well.",
+            "relationship_to_case": [
+                "Laboratory technician",
+                "Maintains laboratory access systems",
+                "Had authorized access to Dr. Laurent's office",
+                "Was responsible for equipment maintenance that evening"
+            ],
+            "statement": "I was repairing the cryogenic chamber from around 18:40 until shortly after 20:00. I never went near Dr. Laurent's office. I was in the laboratory the entire time.",
+            "alibi": "Claims he was repairing the cryogenic chamber continuously between 18:40 and 20:00.",
+            "height": "183 cm",
+            "hair_color": "Black",
+            "eye_color": "Brown",
+            "build": "Broad",
+            "distinguishing_features": "Usually carries a black maintenance bag."
+        },
+        {
+            "suspect_id": "SUSPECT004",
+            "name": "Nora Bennett",
+            "age": 46,
+            "occupation": "Division Supervisor",
+            "description": "The supervisor of the Quantum Materials Division. Nora has administrative authority over the researchers and access to most areas of the institute.",
+            "relationship_to_case": [
+                "Supervisor of the division",
+                "Has administrative access to the building",
+                "Responsible for the division's research security"
+            ],
+            "statement": "I left my office at approximately 18:45 and went straight home. I did not know the research drive was missing until Dr. Laurent contacted me later that evening.",
+            "alibi": "Claims she left the institute at 18:45.",
+            "height": "171 cm",
+            "hair_color": "Dark brown",
+            "eye_color": "Green",
+            "build": "Average",
+            "distinguishing_features": "Always wears a distinctive red scarf."
+        }
+    ],
+
+    "evidence": [{
+            "evidence_id": "EVID001",
+            "title": "Office Access Log",
+            "evidence_type": "Access Record",
+            "description": "Electronic access records for Dr. Laurent's office on December 18.",
+            "location_found": "Security office",
+            "source": "Building access-control system",
+            "content": "The office door was opened at 18:20 by Dr. Laurent, at 18:47 using Marc Delacroix's authorization, and at 19:14 by an administrative override.",
+            "timestamp": "2026-12-18 20:15"
+        },
+        {
+            "evidence_id": "EVID002",
+            "title": "Laboratory Equipment Log",
+            "evidence_type": "Digital Record",
+            "description": "Automatic activity log from the cryogenic chamber.",
+            "location_found": "Laboratory computer",
+            "source": "Cryogenic chamber monitoring system",
+            "content": "The cryogenic chamber was operating normally from 18:32 until 19:05. No maintenance activity was recorded between 19:05 and 19:42.",
+            "timestamp": "2026-12-18 20:10"
+        },
+        {
+            "evidence_id": "EVID003",
+            "title": "Security Camera Footage",
+            "evidence_type": "Video",
+            "description": "Camera footage from the second-floor corridor.",
+            "location_found": "Security office",
+            "source": "Hallway security camera",
+            "content": "At 18:46, Marc Delacroix walks toward Dr. Laurent's office carrying his black maintenance bag. At 18:53, he leaves the office area and walks toward the laboratory.",
+            "timestamp": "2026-12-18 21:00"
+        },
+        {
+            "evidence_id": "EVID004",
+            "title": "Deleted Printer Record",
+            "evidence_type": "Digital Record",
+            "description": "Recovered print-server information from the second-floor printer.",
+            "location_found": "IT department",
+            "source": "Print server backup",
+            "content": "A document named 'QM_Final_Results.pdf' was printed from the laboratory workstation at 19:11. The original print record had been manually deleted.",
+            "timestamp": "2026-12-19 09:20"
+        },
+        {
+            "evidence_id": "EVID005",
+            "title": "Coffee Cup",
+            "evidence_type": "Physical Evidence",
+            "description": "A half-finished coffee cup was found on the desk inside Dr. Laurent's office.",
+            "location_found": "Dr. Laurent's office",
+            "source": "Crime scene examination",
+            "content": "The cup contained a receipt from the institute cafeteria showing a purchase at 19:07.",
+            "timestamp": "2026-12-19 08:40"
+        },
+        {
+            "evidence_id": "EVID006",
+            "title": "Research Drive Case",
+            "evidence_type": "Physical Evidence",
+            "description": "The protective case that normally held the research drive.",
+            "location_found": "Dr. Laurent's office",
+            "source": "Crime scene examination",
+            "content": "The case was found open and empty. There were no signs of forced entry or damage.",
+            "timestamp": "2026-12-19 08:35"
+        },
+        {
+            "evidence_id": "EVID007",
+            "title": "Email from Dr. Laurent",
+            "evidence_type": "Email",
+            "description": "An email sent to the division supervisor two days before the disappearance.",
+            "location_found": "Dr. Laurent's computer",
+            "source": "Email archive",
+            "content": "Dr. Laurent informed Nora Bennett that the research drive contained the final experimental results and that access should be restricted until the grant submission.",
+            "timestamp": "2026-12-16 16:22"
+        },
+        {
+            "evidence_id": "EVID008",
+            "title": "Maintenance Request",
+            "evidence_type": "Document",
+            "description": "A scheduled maintenance request for the cryogenic chamber.",
+            "location_found": "Maintenance office",
+            "source": "Maintenance database",
+            "content": "The cryogenic chamber maintenance request was scheduled for December 19, not December 18.",
+            "timestamp": "2026-12-18 17:30"
+        },
+        {
+            "evidence_id": "EVID009",
+            "title": "USB Adapter",
+            "evidence_type": "Physical Evidence",
+            "description": "A USB-C adapter was discovered underneath a cabinet in the laboratory.",
+            "location_found": "Quantum Materials laboratory",
+            "source": "Laboratory search",
+            "content": "The adapter is compatible with the missing research drive. It has fingerprints belonging to Marc Delacroix.",
+            "timestamp": "2026-12-19 10:05"
+        },
+        {
+            "evidence_id": "EVID010",
+            "title": "Parking Exit Record",
+            "evidence_type": "Access Record",
+            "description": "Vehicle exit records from the institute's underground parking garage.",
+            "location_found": "Security office",
+            "source": "Parking barrier system",
+            "content": "Nora Bennett's vehicle exited the parking garage at 18:51.",
+            "timestamp": "2026-12-19 08:15"
+        }
+    ],
+
+    "clues": [{
+            "clue_id": "CLUE001",
+            "title": "The Office Was Accessed at 18:47",
+            "description": "The access log shows that someone used Marc Delacroix's authorization to enter Dr. Laurent's office shortly after 18:45.",
+            "source_evidence_id": "EVID001",
+            "discovery_condition": "Examine the office access log.",
+            "importance": "high"
+        },
+        {
+            "clue_id": "CLUE002",
+            "title": "The Maintenance Story Does Not Match",
+            "description": "The cryogenic chamber's activity records show a period during which no maintenance occurred.",
+            "source_evidence_id": "EVID002",
+            "discovery_condition": "Examine the laboratory equipment log.",
+            "importance": "high"
+        },
+        {
+            "clue_id": "CLUE003",
+            "title": "Marc Was Near the Office",
+            "description": "Security footage places Marc near Dr. Laurent's office carrying his maintenance bag.",
+            "source_evidence_id": "EVID003",
+            "discovery_condition": "Review the second-floor security footage.",
+            "importance": "high"
+        },
+        {
+            "clue_id": "CLUE004",
+            "title": "Someone Printed the Research Results",
+            "description": "A document containing the final research results was printed shortly before the drive disappeared.",
+            "source_evidence_id": "EVID004",
+            "discovery_condition": "Recover the deleted printer record.",
+            "importance": "high"
+        },
+        {
+            "clue_id": "CLUE005",
+            "title": "Someone Was in the Office at 19:07",
+            "description": "The cafeteria receipt found with the coffee cup indicates that someone had recently brought a cafeteria drink into the office.",
+            "source_evidence_id": "EVID005",
+            "discovery_condition": "Examine the coffee cup and its receipt.",
+            "importance": "medium"
+        },
+        {
+            "clue_id": "CLUE006",
+            "title": "No Forced Entry",
+            "description": "The research drive was removed from its case without damaging the door or the case.",
+            "source_evidence_id": "EVID006",
+            "discovery_condition": "Examine the empty drive case.",
+            "importance": "medium"
+        },
+        {
+            "clue_id": "CLUE007",
+            "title": "The Drive Was Extremely Valuable",
+            "description": "Dr. Laurent's email confirms that the drive contained the final research results and was considered highly confidential.",
+            "source_evidence_id": "EVID007",
+            "discovery_condition": "Read Dr. Laurent's email archive.",
+            "importance": "medium"
+        },
+        {
+            "clue_id": "CLUE008",
+            "title": "There Was No Scheduled Maintenance",
+            "description": "The maintenance database shows that Marc had no scheduled reason to work on the cryogenic chamber that evening.",
+            "source_evidence_id": "EVID008",
+            "discovery_condition": "Check the maintenance schedule.",
+            "importance": "high"
+        },
+        {
+            "clue_id": "CLUE009",
+            "title": "The Adapter Links Marc to the Drive",
+            "description": "A USB adapter compatible with the missing drive was found in the laboratory and contains Marc's fingerprints.",
+            "source_evidence_id": "EVID009",
+            "discovery_condition": "Search the laboratory thoroughly.",
+            "importance": "high"
+        },
+        {
+            "clue_id": "CLUE010",
+            "title": "Nora Left Earlier Than She Claimed",
+            "description": "Parking records show Nora's vehicle leaving the institute at 18:51.",
+            "source_evidence_id": "EVID010",
+            "discovery_condition": "Check the underground parking records.",
+            "importance": "medium"
+        }
+    ],
+
+    "timeline": [{
+            "event_id": "EVENT001",
+            "description": "Dr. Laurent confirms that the research drive is inside his office.",
+            "date": "2026-12-18",
+            "time": "18:20",
+            "time_precision": "exact",
+            "event_type": "actual",
+            "location": "Dr. Laurent's office",
+            "related_person": "DR_LAURENT",
+            "source_id": "EVID001",
+            "source_type": "evidence"
+        },
+        {
+            "event_id": "EVENT002",
+            "description": "The cryogenic chamber begins normal operation.",
+            "date": "2026-12-18",
+            "time": "18:32",
+            "time_precision": "exact",
+            "event_type": "actual",
+            "location": "Quantum Materials laboratory",
+            "related_person": "SUSPECT003",
+            "source_id": "EVID002",
+            "source_type": "evidence"
+        },
+        {
+            "event_id": "EVENT003",
+            "description": "Marc Delacroix enters the corridor leading toward Dr. Laurent's office.",
+            "date": "2026-12-18",
+            "time": "18:46",
+            "time_precision": "exact",
+            "event_type": "actual",
+            "location": "Second-floor corridor",
+            "related_person": "SUSPECT003",
+            "source_id": "EVID003",
+            "source_type": "evidence"
+        },
+        {
+            "event_id": "EVENT004",
+            "description": "The office is accessed using Marc's authorization.",
+            "date": "2026-12-18",
+            "time": "18:47",
+            "time_precision": "exact",
+            "event_type": "actual",
+            "location": "Dr. Laurent's office",
+            "related_person": "SUSPECT003",
+            "source_id": "EVID001",
+            "source_type": "evidence"
+        },
+        {
+            "event_id": "EVENT005",
+            "description": "Marc leaves the office area and returns toward the laboratory.",
+            "date": "2026-12-18",
+            "time": "18:53",
+            "time_precision": "exact",
+            "event_type": "actual",
+            "location": "Second-floor corridor",
+            "related_person": "SUSPECT003",
+            "source_id": "EVID003",
+            "source_type": "evidence"
+        },
+        {
+            "event_id": "EVENT006",
+            "description": "Nora Bennett's vehicle exits the institute parking garage.",
+            "date": "2026-12-18",
+            "time": "18:51",
+            "time_precision": "exact",
+            "event_type": "actual",
+            "location": "Underground parking garage",
+            "related_person": "SUSPECT004",
+            "source_id": "EVID010",
+            "source_type": "evidence"
+        },
+        {
+            "event_id": "EVENT007",
+            "description": "The cryogenic chamber stops recording maintenance activity.",
+            "date": "2026-12-18",
+            "time": "19:05",
+            "time_precision": "exact",
+            "event_type": "actual",
+            "location": "Quantum Materials laboratory",
+            "related_person": "SUSPECT003",
+            "source_id": "EVID002",
+            "source_type": "evidence"
+        },
+        {
+            "event_id": "EVENT008",
+            "description": "A document containing the final research results is printed from the laboratory workstation.",
+            "date": "2026-12-18",
+            "time": "19:11",
+            "time_precision": "exact",
+            "event_type": "actual",
+            "location": "Quantum Materials laboratory",
+            "related_person": "SUSPECT003",
+            "source_id": "EVID004",
+            "source_type": "evidence"
+        },
+        {
+            "event_id": "EVENT009",
+            "description": "The office is opened using an administrative override.",
+            "date": "2026-12-18",
+            "time": "19:14",
+            "time_precision": "exact",
+            "event_type": "actual",
+            "location": "Dr. Laurent's office",
+            "related_person": null,
+            "source_id": "EVID001",
+            "source_type": "evidence"
+        },
+        {
+            "event_id": "EVENT010",
+            "description": "The missing research drive is discovered.",
+            "date": "2026-12-18",
+            "time": "20:00",
+            "time_precision": "approximate",
+            "event_type": "reported",
+            "location": "Dr. Laurent's office",
+            "related_person": "DR_LAURENT",
+            "source_id": "EVID006",
+            "source_type": "evidence"
+        }
+    ],
+
+    "witness_statements": [{
+            "statement_id": "STAT001",
+            "witness_id": "SUSPECT004",
+            "content": "I saw Marc carrying his black maintenance bag toward Dr. Laurent's office around 18:45. I assumed he was going to repair something.",
+            "date_given": "2026-12-19",
+            "location": "Security office",
+            "statement_type": "observation",
+            "source": "Interview",
+            "reliability": "High"
+        },
+        {
+            "statement_id": "STAT002",
+            "witness_id": "SUSPECT002",
+            "content": "I saw Sarah in the cafeteria shortly after 19:00. She bought a coffee and stayed for several minutes.",
+            "date_given": "2026-12-19",
+            "location": "Institute cafeteria",
+            "statement_type": "observation",
+            "source": "Interview",
+            "reliability": "Medium"
+        },
+        {
+            "statement_id": "STAT003",
+            "witness_id": "SUSPECT001",
+            "content": "Marc told me he was working on the cryogenic chamber continuously that evening.",
+            "date_given": "2026-12-19",
+            "location": "Maintenance office",
+            "statement_type": "reported_claim",
+            "source": "Interview",
+            "reliability": "Medium"
+        },
+        {
+            "statement_id": "STAT004",
+            "witness_id": "SUSPECT001",
+            "content": "I heard the printer running in the laboratory shortly after 19:00. I did not see who was using it.",
+            "date_given": "2026-12-19",
+            "location": "Second-floor corridor",
+            "statement_type": "observation",
+            "source": "Interview",
+            "reliability": "Medium"
+        }
+    ],
+
+    "contradictions": [{
+            "contradiction_id": "CONTR001",
+            "description": "Marc claims he was continuously repairing the cryogenic chamber from 18:40 to 20:00, but the equipment log shows no maintenance activity between 19:05 and 19:42.",
+            "source_a_id": "EVID002",
+            "source_a_type": "evidence",
+            "source_b_id": "SUSPECT003",
+            "source_b_type": "suspect_statement",
+            "related_suspect_id": "SUSPECT003",
+            "importance": "high"
+        },
+        {
+            "contradiction_id": "CONTR002",
+            "description": "Marc claims he never went near Dr. Laurent's office, but security footage places him directly outside the office at 18:46.",
+            "source_a_id": "EVID003",
+            "source_a_type": "evidence",
+            "source_b_id": "SUSPECT003",
+            "source_b_type": "suspect_statement",
+            "related_suspect_id": "SUSPECT003",
+            "importance": "high"
+        },
+        {
+            "contradiction_id": "CONTR003",
+            "description": "Nora claims she left the institute at 18:45, but the parking system records her vehicle leaving at 18:51.",
+            "source_a_id": "EVID010",
+            "source_a_type": "evidence",
+            "source_b_id": "SUSPECT004",
+            "source_b_type": "suspect_statement",
+            "related_suspect_id": "SUSPECT004",
+            "importance": "medium"
+        },
+        {
+            "contradiction_id": "CONTR004",
+            "description": "Marc claims there was a maintenance reason for him to be working that evening, but the maintenance database shows that the cryogenic chamber was scheduled for maintenance the following day.",
+            "source_a_id": "EVID008",
+            "source_a_type": "evidence",
+            "source_b_id": "STAT003",
+            "source_b_type": "witness_statement",
+            "related_suspect_id": "SUSPECT003",
+            "importance": "high"
+        }
+    ],
+
+    "evidence_requirements": [
+        "EVID001",
+        "EVID002",
+        "EVID003",
+        "EVID009"
+    ]
+}
