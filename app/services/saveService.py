@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from datetime import datetime
 from app.models.investigation import Investigation
 
 class SaveService:
@@ -26,3 +27,25 @@ class SaveService:
         with file_path.open("w" , encoding="utf-8") as file:
             json.dump(data, file, indent=4)  # dump takes python data and writes it as a JSON into a file
         return file_path
+
+    def load_investigation(self, investigation_id):
+        file_path = self.save_folder / f"{investigation_id}.json"
+        if not file_path.exists():
+            raise FileNotFoundError("Save file not found")
+        with file_path.open("r", encoding="utf-8") as file:
+            data = json.load(file)
+        investigation = Investigation(
+                data["investigation_id"],
+                data["case_id"],
+                data["status"],
+                data["investigated_suspect_ids"],
+                data["discovered_clue_ids"],
+                data["discovered_event_ids"],
+                data["identified_contradiction_ids"],
+                data["notes"],
+                data["accusation_history"],
+                data["examined_evidence_ids"]
+            )
+        investigation.created_at = datetime.fromisoformat(data["created_at"])
+        investigation.updated_at = datetime.fromisoformat(data["updated_at"])
+        return investigation

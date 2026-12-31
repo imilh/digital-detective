@@ -1,0 +1,16 @@
+{
+    "investigation_id": "INV001",
+    "case_id": "CASE001",
+    "status": "in_progress",
+    "investigated_suspect_ids": [
+        "SUSPECT001"
+    ],
+    "discovered_clue_ids": [],
+    "discovered_event_ids": [],
+    "identified_contradiction_ids": [],
+    "notes": [],
+    "accusation_history": [],
+    "examined_evidence_ids": [],
+    "created_at": "2026-12-31T05:15:16.547909",
+    "updated_at": "2026-12-31T05:15:16.547912"
+}
