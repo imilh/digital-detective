@@ -1,5 +1,5 @@
 class Case :
-    def __init__(self, case_id, title, description, max_supporting_items, solution, suspects = None , evidence = None , clues = None, timeline = None , contradictions = None, evidence_requirements = None):
+    def __init__(self, case_id, title, description, max_supporting_items, solution, suspects = None , evidence = None , clues = None, timeline = None , contradictions = None, evidence_requirements = None, witness_statements = None):
         if title == None or title == "":
             raise ValueError("Missing title")
         self.title = title
@@ -33,9 +33,10 @@ class Case :
         if evidence_requirements == None:
             evidence_requirements = []
         self.evidence_requirements = evidence_requirements
+        if witness_statements == None:
+            witness_statements = []
+        self.witness_statements = witness_statements
         
-    
     def __str__(self):
         return f"{self.case_id}: {self.title}"
     ...
- 
